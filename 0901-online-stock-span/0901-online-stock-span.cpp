@@ -4,26 +4,18 @@ public:
         
     }
 
-    stack <int> s ;
-    vector <int> elements ;
+    stack <pair<int ,int>> s ;
     
     int next(int price) {
-        int i = elements.size() ;
+        int span = 1 ;
 
-        while(!s.empty() && elements[s.top()] <= price) s.pop() ;
-        elements.push_back(price) ;
-
-        int ans = 1 ;
-
-        if(s.empty()){
-            s.push(i) ;
-            return i + 1 ;
-        }else{
-            ans = i - s.top() ;
-            s.push(i) ;
-
-            return ans ;
+        while(!s.empty() && s.top().first <= price){
+            span += s.top().second ;
+            s.pop() ;
         }
+
+        s.push({price, span}) ;
+        return span ;
     }
 };
 
