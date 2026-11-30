@@ -231,6 +231,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0496-next-greater-element-i](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0735-asteroid-collision) |
+| [0901-online-stock-span](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0907-sum-of-subarray-minimums) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1021-remove-outermost-parentheses) |
@@ -304,6 +305,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0084-largest-rectangle-in-histogram](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0907-sum-of-subarray-minimums) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2104-sum-of-subarray-ranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
@@ -315,6 +317,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0173-binary-search-tree-iterator](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0232-implement-queue-using-stacks) |
+| [0901-online-stock-span](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0901-online-stock-span) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -688,4 +691,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0204-count-primes) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
