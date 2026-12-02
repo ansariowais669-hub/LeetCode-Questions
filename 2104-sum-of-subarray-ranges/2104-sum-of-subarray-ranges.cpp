@@ -53,7 +53,7 @@ public:
         long long totalSum = 0 ;
 
         for(int i=0 ; i<n ; i++){
-            maxSum = 1LL * (i-PGE[i]) * (NGE[i]-i) * nums[i] ;
+            maxSum = 1LL * (i-PGE[i]) * (NGE[i]-i) * nums[i] ; // number of subarrays in which nums[i] is max element in (i-PGE[i])*(NGE[i]-i)
             minSum = 1LL * (i-PSE[i]) * (NSE[i]-i) * nums[i] ;
 
             totalSum += (maxSum - minSum) ;
