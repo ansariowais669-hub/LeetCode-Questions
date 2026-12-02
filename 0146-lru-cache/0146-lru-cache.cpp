@@ -30,12 +30,17 @@ public:
         newNode->prev = head ;
     }
 
-    void deleteNode(Node* oldNode){ // O(1)
-        Node* oldPrev = oldNode->prev ;
-        Node* oldNext = oldNode->next ;
+    void detachNode(Node* oldNode) {// only detach don't delete
+        Node* oldPrev = oldNode->prev;
+        Node* oldNext = oldNode->next;
 
-        oldPrev->next = oldNext ;
+        oldPrev->next = oldNext;
         oldNext->prev = oldPrev;
+    }
+
+    void deleteNode(Node* oldNode){
+        detachNode(oldNode) ;
+        delete oldNode ;
     }
 
     LRUCache(int capacity) { //O(1)
@@ -51,7 +56,7 @@ public:
         int ans = ansNode->val ;
 
         m.erase(key) ;
-        deleteNode(ansNode) ;
+        detachNode(ansNode) ;
 
         addNode(ansNode) ;
         m[key] = ansNode ;
