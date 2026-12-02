@@ -110,6 +110,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0234-palindrome-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0237-delete-node-in-a-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0460-lfu-cache](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0460-lfu-cache) |
 | [0817-linked-list-components](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0817-linked-list-components) |
 | [0876-middle-of-the-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0876-middle-of-the-linked-list) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
@@ -164,6 +165,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0451-sort-characters-by-frequency](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0454-4sum-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0454-4sum-ii) |
 | [0457-circular-array-loop](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0457-circular-array-loop) |
+| [0460-lfu-cache](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0496-next-greater-element-i) |
 | [0817-linked-list-components](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0817-linked-list-components) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -196,6 +198,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | ------- |
 | [0146-lru-cache](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0146-lru-cache) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0460-lfu-cache](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0460-lfu-cache) |
 ## String
 |  |
 | ------- |
@@ -324,6 +327,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0173-binary-search-tree-iterator](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0232-implement-queue-using-stacks) |
+| [0460-lfu-cache](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0460-lfu-cache) |
 | [0901-online-stock-span](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0901-online-stock-span) |
 ## Dynamic Programming
 |  |
