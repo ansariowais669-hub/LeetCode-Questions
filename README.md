@@ -242,6 +242,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0962-maximum-width-ramp](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0962-maximum-width-ramp) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1021-remove-outermost-parentheses) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 ## Array
 |  |
@@ -304,6 +305,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1584-min-cost-to-connect-all-points](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1901-find-a-peak-element-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1901-find-a-peak-element-ii) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 | [2105-watering-plants-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -321,6 +323,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0907-sum-of-subarray-minimums](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0907-sum-of-subarray-minimums) |
 | [0962-maximum-width-ramp](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0962-maximum-width-ramp) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 ## Design
 |  |
