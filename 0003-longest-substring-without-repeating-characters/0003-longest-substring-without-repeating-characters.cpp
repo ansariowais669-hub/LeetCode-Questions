@@ -10,7 +10,7 @@ public:
 
         m[s[0]] = 0 ;
         for(int end=1 ; end<s.size() ; end++){
-            if(m.find(s[end]) != m.end()) st = max(st, m[s[end]] + 1);
+            if(m.find(s[end]) != m.end()) st = max(st, m[s[end]] + 1); // so that st never moves back,, consider abba.
 
             int length = end - st + 1 ;
             maxLength = max(length, maxLength) ;
