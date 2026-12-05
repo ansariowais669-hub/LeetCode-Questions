@@ -13,10 +13,11 @@ public:
             windowFreq[s[end]]++ ;
             maxFrequency = max(windowFreq[s[end]], maxFrequency) ;
 
-            while((end-st+1) - maxFrequency > k){
+            if((end-st+1) - maxFrequency > k){// if and not while because while will decrease window size which will never contrivute to our answer ever. So just increase st and then move the next end onwards.
                 windowFreq[s[st]]-- ; st++ ;
 
-                for(auto it : windowFreq) maxFrequency = max(it.second, maxFrequency) ; // update the maxFrequency as we are decreasing freuency of some elements
+                // for(auto it : windowFreq) maxFrequency = max(it.second, maxFrequency) ; // update the maxFrequency as we are decreasing freuency of some elements
+                // Not required as when we decrease maxFrequency and decrease windowSize that won't contribute to our answer so better to just update the windowSize and move on
             }
 
             maxLength = max((end-st+1), maxLength) ;
