@@ -171,6 +171,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0496-next-greater-element-i](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0496-next-greater-element-i) |
 | [0817-linked-list-components](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0817-linked-list-components) |
 | [0904-fruit-into-baskets](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0904-fruit-into-baskets) |
+| [0930-binary-subarrays-with-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0930-binary-subarrays-with-sum) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1796-second-largest-digit-in-a-string](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Depth-First Search
@@ -302,6 +303,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0904-fruit-into-baskets](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0912-sort-an-array) |
+| [0930-binary-subarrays-with-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0930-binary-subarrays-with-sum) |
 | [0962-maximum-width-ramp](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0962-maximum-width-ramp) |
 | [0994-rotting-oranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1004-max-consecutive-ones-iii) |
@@ -379,6 +381,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0239-sliding-window-maximum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0904-fruit-into-baskets) |
+| [0930-binary-subarrays-with-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1004-max-consecutive-ones-iii) |
 ## Heap (Priority Queue)
 |  |
@@ -683,6 +686,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | ------- |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0410-split-array-largest-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
+| [0930-binary-subarrays-with-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1004-max-consecutive-ones-iii) |
 ## Bracket Sequences
 |  |
