@@ -1,6 +1,8 @@
 class Solution {
 public:
     int atMostKDistinct(vector<int>& nums, int k){
+        if(k <= 0) return 0 ;
+
         unordered_map <int, int> m ;
         int n = nums.size() ; int distinct = 0 ;
         int ans = 0 ; int left = 0 ;
