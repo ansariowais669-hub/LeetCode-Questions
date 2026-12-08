@@ -18,6 +18,7 @@ public:
 
                 // for(auto it : windowFreq) maxFrequency = max(it.second, maxFrequency) ; // update the maxFrequency as we are decreasing freuency of some elements
                 // Not required as when we decrease maxFrequency and decrease windowSize that won't contribute to our answer so better to just update the windowSize and move on
+                // the algorithm records a new window when it's windowsize is greater than the previous one
             }
 
             maxLength = max((end-st+1), maxLength) ;
