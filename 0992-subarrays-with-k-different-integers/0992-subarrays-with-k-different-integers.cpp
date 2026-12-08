@@ -1,7 +1,7 @@
 class Solution {
 public:
     int atMostKDistinct(vector<int>& nums, int k){
-        if(k <= 0) return 0 ; // not k <= 0 because for k=0 we return 0 subarrays
+        if(k <= 0) return 0 ; 
 
         unordered_map <int, int> m ;
         int n = nums.size() ; int distinct = 0 ;
