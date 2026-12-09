@@ -322,6 +322,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1901-find-a-peak-element-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1901-find-a-peak-element-ii) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [1958-check-if-move-is-legal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1958-check-if-move-is-legal) |
 | [2104-sum-of-subarray-ranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 | [2105-watering-plants-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -555,6 +556,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0733-flood-fill](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0994-rotting-oranges) |
 | [1901-find-a-peak-element-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1901-find-a-peak-element-ii) |
+| [1958-check-if-move-is-legal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1958-check-if-move-is-legal) |
 | [2643-row-with-maximum-ones](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2643-row-with-maximum-ones) |
 ## Graph Theory
 |  |
@@ -730,6 +732,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0204-count-primes) |
+| [1958-check-if-move-is-legal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1958-check-if-move-is-legal) |
 ## Primality Test
 |  |
 | ------- |
