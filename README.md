@@ -289,6 +289,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0216-combination-sum-iii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0216-combination-sum-iii) |
 | [0229-majority-element-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
+| [0260-single-number-iii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0283-move-zeroes) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
@@ -676,6 +677,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 ## Bit Manipulation
 |  |
 | ------- |
+| [0260-single-number-iii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0268-missing-number) |
 ## Binary Indexed Tree
 |  |
