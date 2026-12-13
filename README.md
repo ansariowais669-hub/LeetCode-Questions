@@ -365,6 +365,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0152-maximum-product-subarray](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0213-house-robber-ii) |
+| [0338-counting-bits](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
 | [0746-min-cost-climbing-stairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -684,6 +685,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0190-reverse-bits](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0190-reverse-bits) |
 | [0260-single-number-iii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0338-counting-bits) |
 ## Binary Indexed Tree
 |  |
 | ------- |
