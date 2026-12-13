@@ -6,7 +6,7 @@ public:
         uint32_t num = n ;
 
         for(int i=0 ; i<=31 ; i++){
-            ans = (ans << 1) | (num & 1) ;
+            ans = (ans << 1) | (num & 1) ; // Get the current last bit and set it to ans and then move answer left by to make space
             num = num >> 1 ;
         }
 
