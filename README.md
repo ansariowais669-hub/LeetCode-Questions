@@ -497,6 +497,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0148-sort-list) |
+| [0190-reverse-bits](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0190-reverse-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0493-reverse-pairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0912-sort-an-array) |
@@ -680,6 +681,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 |  |
 | ------- |
 | [0078-subsets](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0078-subsets) |
+| [0190-reverse-bits](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0190-reverse-bits) |
 | [0260-single-number-iii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0268-missing-number) |
 ## Binary Indexed Tree
