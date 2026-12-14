@@ -323,6 +323,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1584-min-cost-to-connect-all-points](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1584-min-cost-to-connect-all-points) |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1707-maximum-xor-with-an-element-from-array/) | Hard |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1901-find-a-peak-element-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1901-find-a-peak-element-ii) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -689,6 +690,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0268-missing-number](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0338-counting-bits) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1707-maximum-xor-with-an-element-from-array/) | Hard |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -724,6 +726,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0014-longest-common-prefix) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1707-maximum-xor-with-an-element-from-array/) | Hard |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
