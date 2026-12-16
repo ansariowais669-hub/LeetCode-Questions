@@ -11,27 +11,31 @@
  */
 class Solution {
 public:
-    stack <int> post ;
-
-    void postorderStack(TreeNode* root){
-        if(root == NULL) return ;
-
-        post.push(root->val) ;
-        postorderStack(root->right) ;
-        postorderStack(root->left) ;
-    }
 
     vector<int> postorderTraversal(TreeNode* root) {
         if(root == NULL) return {} ;
 
-        while(!post.empty()) post.pop() ;
-        postorderStack(root) ;
-
         vector <int> ans ;
-        while(!post.empty()){
-            ans.push_back(post.top()) ;
-            post.pop() ;
-        }
+        stack <TreeNode*> st ;
+        TreeNode* lastVisited = NULL ;
+        TreeNode* curr = root ; 
+
+        while(curr != NULL || !st.empty()){
+            if(curr != NULL){
+                st.push(curr) ;
+                curr = curr->left ;
+            }else{
+                TreeNode* temp = st.top() ;
+
+                if(temp->right != NULL && lastVisited != temp->right){
+                    curr = temp->right ;
+                }else{
+                    ans.push_back(temp->val) ;
+                    lastVisited = temp ;
+                    st.pop() ;
+                }
+            }
+        }  
 
         return ans ;
     }
