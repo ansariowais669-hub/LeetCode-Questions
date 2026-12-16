@@ -11,20 +11,46 @@
  */
 class Solution {
 public:
-    vector <int> ans ;
+    stack <int> post ;
 
-    void postorder(TreeNode* root){
+    void postorderStack(TreeNode* root){
         if(root == NULL) return ;
 
-        postorder(root->left) ;
-        postorder(root->right) ;
-        ans.push_back(root->val) ;
+        post.push(root->val) ;
+        postorderStack(root->right) ;
+        postorderStack(root->left) ;
     }
 
     vector<int> postorderTraversal(TreeNode* root) {
         if(root == NULL) return {} ;
-        
-        postorder(root) ;
+
+        while(!post.empty()) post.pop() ;
+        postorderStack(root) ;
+
+        vector <int> ans ;
+        while(!post.empty()){
+            ans.push_back(post.top()) ;
+            post.pop() ;
+        }
+
         return ans ;
     }
+
+    // Recursive approach
+    // vector <int> ans ;
+
+    // void postorder(TreeNode* root){
+    //     if(root == NULL) return ;
+
+    //     postorder(root->left) ;
+    //     postorder(root->right) ;
+    //     ans.push_back(root->val) ;
+    // }
+
+    // vector<int> postorderTraversal(TreeNode* root) {
+    //     if(root == NULL) return {} ;
+        
+    //     postorder(root) ;
+    //     return ans ;
+    // }
 };
