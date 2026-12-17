@@ -30,8 +30,8 @@ public:
         vector <vector<int>> ans(columns) ;
 
         int idx = 0 ;
-        for(auto it : m){
-            for(auto rowMap : it.second){
+        for(auto &it : m){
+            for(auto &rowMap : it.second){
                 for(auto val : rowMap.second) ans[idx].push_back(val) ;
             }
             idx++ ;
