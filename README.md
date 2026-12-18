@@ -192,6 +192,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0110-balanced-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0145-binary-tree-postorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0200-number-of-islands) |
@@ -448,6 +449,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0110-balanced-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0145-binary-tree-postorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0173-binary-search-tree-iterator](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0199-binary-tree-right-side-view) |
@@ -493,6 +495,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0110-balanced-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0145-binary-tree-postorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0173-binary-search-tree-iterator](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0199-binary-tree-right-side-view) |
