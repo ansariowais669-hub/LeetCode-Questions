@@ -12,26 +12,21 @@
 class Solution {
 public:
 
-    int search(vector<int>& inorder,int left , int right,int val){
-        for(int i=left ; i<=right ; i++){
-            if(inorder[i] == val) return i ;
-        }
-        return -1 ;
-    }
-
-    TreeNode* helper(vector<int>& preorder, vector<int>& inorder,int &preIdx,int left , int right){
+    TreeNode* helper(vector<int>& preorder, vector<int>& inorder,int &preIdx,int left , int right, unordered_map <int, int>& inMap){
         if(left > right) return NULL ;
         TreeNode* root = new TreeNode(preorder[preIdx]) ;
-        int inIdx = search(inorder,left,right,preorder[preIdx]) ;
-        preIdx++ ;
+        int inIdx = inMap[preorder[preIdx++]] ;
 
-        root->left = helper(preorder , inorder, preIdx, left , inIdx-1) ;
-        root->right = helper(preorder , inorder, preIdx, inIdx+1 , right) ;
+        root->left = helper(preorder , inorder, preIdx, left , inIdx-1,inMap) ;
+        root->right = helper(preorder , inorder, preIdx, inIdx+1 , right,inMap) ;
         return root ;
     }
 
     TreeNode* buildTree(vector<int>& preorder, vector<int>& inorder) {
+        unordered_map <int, int> inMap ;
+        for(int i=0 ; i<inorder.size() ; i++) inMap[inorder[i]] = i ;
         int preIdx = 0 ;
-        return helper(preorder,inorder, preIdx, 0 , inorder.size()-1) ;
+
+        return helper(preorder,inorder, preIdx, 0 , inorder.size()-1, inMap) ;
     }
 };
