@@ -11,29 +11,17 @@
  */
 class Solution {
 public:
-    vector <int> paths ;
+    int helper(TreeNode* root, int currNum){
+        if(root == NULL) return 0 ;
 
-    void helper(TreeNode* root, string currPath){
-        if(root == NULL) return ;
+        currNum = currNum * 10 + root->val ;
 
-        if(root->left == NULL && root->right == NULL){
-            char ch = (root->val + '0') ;
-            string Path = currPath + ch ;
-            
-            int path = stoi(Path) ;
-            paths.push_back(path) ;
-            return ;
-        }
+        if(root->left == NULL && root->right == NULL) return currNum ;
 
-        char ch = root->val + '0' ;
-        helper(root->left, currPath+ch) ;
-        helper(root->right, currPath+ch) ;
+        return helper(root->left, currNum) + helper(root->right, currNum) ;
     }
 
     int sumNumbers(TreeNode* root) {
-        paths.clear() ;
-        helper(root, "") ;
-        
-        return accumulate(paths.begin(), paths.end(), 0) ;
+        return helper(root, 0) ;
     }
 };
