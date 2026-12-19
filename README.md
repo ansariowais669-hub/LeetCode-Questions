@@ -180,6 +180,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [0992-subarrays-with-k-different-integers](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1796-second-largest-digit-in-a-string](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Depth-First Search
@@ -215,6 +216,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1192-critical-connections-in-a-network](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1192-critical-connections-in-a-network) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -468,6 +470,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -486,6 +489,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [0994-rotting-oranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0994-rotting-oranges) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -529,6 +533,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0543-diameter-of-binary-tree) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 ## Binary Lifting
 | Problem Name | Difficulty |
 | ------- | ------- |
