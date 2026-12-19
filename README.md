@@ -217,6 +217,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1192-critical-connections-in-a-network](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1192-critical-connections-in-a-network) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -376,6 +377,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0232-implement-queue-using-stacks](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0232-implement-queue-using-stacks) |
 | [0460-lfu-cache](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0460-lfu-cache) |
 | [0901-online-stock-span](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0901-online-stock-span) |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -393,6 +395,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0787-cheapest-flights-within-k-stops](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0907-sum-of-subarray-minimums) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -471,6 +474,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -490,6 +494,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [0994-rotting-oranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0994-rotting-oranges) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -539,6 +544,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | ------- | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Lowest Common Ancestor
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -593,6 +599,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 | [1901-find-a-peak-element-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1901-find-a-peak-element-ii) |
 ## Iterator
 | Problem Name | Difficulty |
@@ -744,6 +751,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0268-missing-number](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0338-counting-bits) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1707-maximum-xor-with-an-element-from-array/) | Hard |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
