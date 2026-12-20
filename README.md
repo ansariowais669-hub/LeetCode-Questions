@@ -215,6 +215,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+| [0968-binary-tree-cameras](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0968-binary-tree-cameras/) | Hard |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1192-critical-connections-in-a-network](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1192-critical-connections-in-a-network) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
@@ -397,6 +398,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0746-min-cost-climbing-stairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0907-sum-of-subarray-minimums) |
+| [0968-binary-tree-cameras](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0968-binary-tree-cameras/) | Hard |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Queue
@@ -475,6 +477,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0652-find-duplicate-subtrees](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0652-find-duplicate-subtrees/) | Medium |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+| [0968-binary-tree-cameras](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0968-binary-tree-cameras/) | Hard |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
@@ -529,6 +532,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0652-find-duplicate-subtrees](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0652-find-duplicate-subtrees/) | Medium |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+| [0968-binary-tree-cameras](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0968-binary-tree-cameras/) | Hard |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## String Matching
@@ -544,6 +548,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0543-diameter-of-binary-tree) |
+| [0968-binary-tree-cameras](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0968-binary-tree-cameras/) | Hard |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 ## Binary Lifting
 | Problem Name | Difficulty |
