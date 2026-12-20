@@ -44,7 +44,7 @@ public:
         return s ;
     }
 
-    TreeNode* build(string s, int& idx){
+    TreeNode* build(string& s, int& idx){
         if(s[idx] == '#'){
             idx += 2 ;
             return NULL ;
