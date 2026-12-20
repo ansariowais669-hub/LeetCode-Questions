@@ -32,7 +32,7 @@ public:
     }
 
     int minCameraCover(TreeNode* root) {
-        if(dfs(root) == 0) cameras++ ;
+        if(dfs(root) == 0) cameras++ ; // if root is still uncovered
         return cameras ;
     }
 };
