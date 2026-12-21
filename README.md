@@ -354,6 +354,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [2104-sum-of-subarray-ranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 | [2105-watering-plants-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2293-min-max-game](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/2293-min-max-game/) | Easy |
 | [2643-row-with-maximum-ones](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2643-row-with-maximum-ones) |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -745,6 +746,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0735-asteroid-collision](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0735-asteroid-collision) |
 | [2105-watering-plants-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2293-min-max-game](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/2293-min-max-game/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
