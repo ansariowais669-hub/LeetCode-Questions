@@ -20,6 +20,8 @@ public:
 
         inOrder(root->left) ;
 
+        // if two adjacent nodes are swapped then this condition is flagged once and we get the first and second nodes
+        // For two non-adjacent nodes, this condition if flagged a second time and we get the second node as well
         if(prev != NULL && prev->val > root->val){
             if(first == NULL) first = prev ;
             second = root ;
