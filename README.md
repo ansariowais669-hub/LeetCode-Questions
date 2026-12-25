@@ -185,6 +185,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1796-second-largest-digit-in-a-string](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1796-second-largest-digit-in-a-string) |
+| [2121-intervals-between-identical-elements](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/2121-intervals-between-identical-elements/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -361,6 +362,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1958-check-if-move-is-legal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1958-check-if-move-is-legal) |
 | [2104-sum-of-subarray-ranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 | [2105-watering-plants-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2105-watering-plants-ii) |
+| [2121-intervals-between-identical-elements](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/2121-intervals-between-identical-elements/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2293-min-max-game](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/2293-min-max-game/) | Easy |
 | [2643-row-with-maximum-ones](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2643-row-with-maximum-ones) |
@@ -828,6 +830,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0930-binary-subarrays-with-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2121-intervals-between-identical-elements](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/2121-intervals-between-identical-elements/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
