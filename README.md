@@ -90,8 +90,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Linked List
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0002-add-two-numbers](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0023-merge-k-sorted-lists) |
@@ -115,8 +115,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0876-middle-of-the-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0876-middle-of-the-linked-list) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Recursion
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0002-add-two-numbers](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0024-swap-nodes-in-pairs) |
@@ -125,8 +125,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0234-palindrome-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0234-palindrome-linked-list) |
 | [1922-count-good-numbers](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1922-count-good-numbers) |
 ## Two Pointers
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0016-3sum-closest](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -145,8 +145,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [2105-watering-plants-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
@@ -187,8 +187,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1796-second-largest-digit-in-a-string](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2121-intervals-between-identical-elements](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/2121-intervals-between-identical-elements/) | Medium |
 ## Depth-First Search
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0079-word-search](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0099-recover-binary-search-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0099-recover-binary-search-tree) |
@@ -226,14 +226,14 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Doubly-Linked List
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0146-lru-cache](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0146-lru-cache) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0460-lfu-cache](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0460-lfu-cache) |
 ## String
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0008-string-to-integer-atoi) |
@@ -259,8 +259,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1796-second-largest-digit-in-a-string](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1903-largest-odd-number-in-string](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1903-largest-odd-number-in-string) |
 ## Stack
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0020-valid-parentheses](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0084-largest-rectangle-in-histogram) |
@@ -285,8 +285,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1944-number-of-visible-people-in-a-queue](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 ## Array
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0014-longest-common-prefix) |
 | [0016-3sum-closest](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0016-3sum-closest) |
@@ -346,6 +346,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0912-sort-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0912-sort-an-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0930-binary-subarrays-with-sum) |
 | [0962-maximum-width-ramp](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0962-maximum-width-ramp) |
+| [0973-k-closest-points-to-origin](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1004-max-consecutive-ones-iii) |
@@ -367,8 +368,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [2293-min-max-game](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/2293-min-max-game/) | Easy |
 | [2643-row-with-maximum-ones](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2643-row-with-maximum-ones) |
 ## Monotonic Stack
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0085-maximal-rectangle) |
@@ -382,8 +383,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1944-number-of-visible-people-in-a-queue](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 ## Design
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0146-lru-cache](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0173-binary-search-tree-iterator) |
@@ -395,8 +396,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0901-online-stock-span](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0901-online-stock-span) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Dynamic Programming
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0070-climbing-stairs) |
@@ -415,15 +416,15 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Queue
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0387-first-unique-character-in-a-string) |
 ## Counting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0229-majority-element-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0387-first-unique-character-in-a-string) |
@@ -431,8 +432,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0992-subarrays-with-k-different-integers](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Sliding Window
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
@@ -444,8 +445,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Heap (Priority Queue)
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
@@ -454,20 +455,21 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0451-sort-characters-by-frequency](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0912-sort-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Monotonic Queue
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
 ## Greedy
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0134-gas-station](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0134-gas-station) |
 | [0410-split-array-largest-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
 | [0846-hand-of-straights](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0846-hand-of-straights/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1903-largest-odd-number-in-string) |
 ## Tree
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0099-recover-binary-search-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0100-same-tree) |
@@ -504,8 +506,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Breadth-First Search
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0100-same-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0102-binary-tree-level-order-traversal) |
@@ -526,8 +528,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Binary Tree
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0099-recover-binary-search-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0100-same-tree) |
@@ -562,35 +564,35 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
 ## String Matching
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0572-subtree-of-another-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0572-subtree-of-another-tree) |
 | [0796-rotate-string](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0796-rotate-string) |
 ## Hash Function
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0572-subtree-of-another-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0572-subtree-of-another-tree) |
 ## DP on Trees
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0543-diameter-of-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0968-binary-tree-cameras/) | Hard |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
 ## Binary Lifting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Lowest Common Ancestor
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Divide and Conquer
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0023-merge-k-sorted-lists) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -602,9 +604,10 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0347-top-k-frequent-elements](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0493-reverse-pairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Backtracking
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0040-combination-sum-ii) |
@@ -615,8 +618,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0216-combination-sum-iii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0257-binary-tree-paths) |
 ## Binary Search Tree
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0035-search-insert-position) |
 | [0099-recover-binary-search-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0099-recover-binary-search-tree) |
@@ -646,19 +649,19 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 | [1901-find-a-peak-element-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1901-find-a-peak-element-ii) |
 ## Iterator
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0173-binary-search-tree-iterator) |
 ## Union-Find
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0547-number-of-provinces) |
 | [1584-min-cost-to-connect-all-points](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1584-min-cost-to-connect-all-points) |
 ## Matrix
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0048-rotate-image](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0079-word-search) |
@@ -672,8 +675,8 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1958-check-if-move-is-legal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1958-check-if-move-is-legal) |
 | [2643-row-with-maximum-ones](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2643-row-with-maximum-ones) |
 ## Graph Theory
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0207-course-schedule](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0547-number-of-provinces) |
@@ -681,45 +684,45 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1192-critical-connections-in-a-network](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1192-critical-connections-in-a-network) |
 | [1584-min-cost-to-connect-all-points](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1584-min-cost-to-connect-all-points) |
 ## Topological Sort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0207-course-schedule](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0210-course-schedule-ii) |
 ## Directed Acyclic Graph
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0207-course-schedule](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0207-course-schedule) |
 ## Minimum Spanning Tree
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1584-min-cost-to-connect-all-points) |
 ## Prim's Algorithm
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1584-min-cost-to-connect-all-points) |
 ## Kruskal's Algorithm
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1584-min-cost-to-connect-all-points) |
 ## Borůvka's Algorithm
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1584-min-cost-to-connect-all-points) |
 ## Shortest Path
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Biconnected Component
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1192-critical-connections-in-a-network) |
 ## Bridge (Graph)
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1192-critical-connections-in-a-network) |
 ## Math
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0002-add-two-numbers](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0048-rotate-image) |
@@ -727,16 +730,17 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0204-count-primes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0268-missing-number) |
 | [0400-nth-digit](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0400-nth-digit) |
+| [0973-k-closest-points-to-origin](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1903-largest-odd-number-in-string) |
 | [1922-count-good-numbers](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1922-count-good-numbers) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Memoization
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0070-climbing-stairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0070-climbing-stairs) |
 ## Sorting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0016-3sum-closest](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0056-merge-intervals) |
@@ -751,51 +755,53 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0451-sort-characters-by-frequency](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0846-hand-of-straights](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0846-hand-of-straights/) | Medium |
 | [0912-sort-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Merge Sort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0148-sort-list) |
 | [0493-reverse-pairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0912-sort-an-array) |
 ## Bucket Sort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0912-sort-an-array) |
 ## Radix Sort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0912-sort-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0912-sort-an-array) |
 ## Counting Sort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0912-sort-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0912-sort-an-array) |
 ## Quickselect
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0973-k-closest-points-to-origin](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Simulation
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0735-asteroid-collision](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0735-asteroid-collision) |
 | [2105-watering-plants-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2293-min-max-game](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/2293-min-max-game/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0229-majority-element-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0229-majority-element-ii) |
 ## Quicksort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0056-merge-intervals](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0056-merge-intervals) |
 ## Bit Manipulation
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0078-subsets](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0078-subsets) |
 | [0190-reverse-bits](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0190-reverse-bits) |
 | [0260-single-number-iii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0260-single-number-iii) |
@@ -805,26 +811,26 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1707-maximum-xor-with-an-element-from-array/) | Hard |
 ## Binary Indexed Tree
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0493-reverse-pairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0493-reverse-pairs) |
 ## Segment Tree
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0493-reverse-pairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0493-reverse-pairs) |
 ## Ordered Set
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0456-132-pattern](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0456-132-pattern) |
 | [0493-reverse-pairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0493-reverse-pairs) |
 ## Treap
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0493-reverse-pairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0493-reverse-pairs) |
 ## Prefix Sum
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0410-split-array-largest-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
 | [0930-binary-subarrays-with-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0930-binary-subarrays-with-sum) |
@@ -832,51 +838,59 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2121-intervals-between-identical-elements](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/2121-intervals-between-identical-elements/) | Medium |
 ## Bracket Sequences
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1021-remove-outermost-parentheses) |
 ## Trie
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0014-longest-common-prefix) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1707-maximum-xor-with-an-element-from-array/) | Hard |
 ## Manacher
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0005-longest-palindromic-substring) |
 ## Number Theory
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0204-count-primes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0204-count-primes) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Floyd's Cycle Finding Algorithm
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0457-circular-array-loop](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0457-circular-array-loop) |
 ## Tournament Sort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0023-merge-k-sorted-lists) |
 ## Enumeration
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0204-count-primes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0204-count-primes) |
 | [1958-check-if-move-is-legal](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1958-check-if-move-is-legal) |
 ## Primality Test
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0204-count-primes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0204-count-primes) |
 ## Sieve Theory
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0204-count-primes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0204-count-primes) |
 ## Prime Number Sieve
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0204-count-primes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0204-count-primes) |
 ## Data Stream
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0901-online-stock-span](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0901-online-stock-span) |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## K-D Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 <!---LeetCode Topics End-->
