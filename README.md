@@ -300,6 +300,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0042-trapping-rain-water](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
 | [0047-permutations-ii](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0048-rotate-image) |
+| [0055-jump-game](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0078-subsets) |
@@ -407,6 +408,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0118-pascals-triangle) |
@@ -474,6 +476,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0134-gas-station) |
 | [0410-split-array-largest-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0455-assign-cookies) |
