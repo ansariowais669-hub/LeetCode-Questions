@@ -661,6 +661,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0400-nth-digit](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0400-nth-digit) |
 | [0410-split-array-largest-sum](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
+| [0441-arranging-coins](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0441-arranging-coins) |
 | [0449-serialize-and-deserialize-bst](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0450-delete-node-in-a-bst) |
 | [0456-132-pattern](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0456-132-pattern) |
@@ -758,6 +759,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0204-count-primes](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0268-missing-number) |
 | [0400-nth-digit](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0400-nth-digit) |
+| [0441-arranging-coins](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0441-arranging-coins) |
 | [0973-k-closest-points-to-origin](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1903-largest-odd-number-in-string) |
 | [1922-count-good-numbers](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/1922-count-good-numbers) |
