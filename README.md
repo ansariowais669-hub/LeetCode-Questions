@@ -409,6 +409,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0449-serialize-and-deserialize-bst](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0460-lfu-cache](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0460-lfu-cache) |
+| [0855-exam-room](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0855-exam-room/) | Medium |
 | [0901-online-stock-span](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0901-online-stock-span) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 ## Dynamic Programming
@@ -478,6 +479,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0451-sort-characters-by-frequency](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0855-exam-room](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0855-exam-room/) | Medium |
 | [0912-sort-an-array](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Monotonic Queue
@@ -867,6 +869,7 @@ This repository is continuously updated as I solve more LeetCode problems. Every
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0456-132-pattern](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0456-132-pattern) |
 | [0493-reverse-pairs](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/master/0493-reverse-pairs) |
+| [0855-exam-room](https://github.com/ansariowais669-hub/LeetCode-Questions/tree/main/0855-exam-room/) | Medium |
 ## Treap
 | Problem Name | Difficulty |
 | ------- | ------- |
